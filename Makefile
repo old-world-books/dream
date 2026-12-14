@@ -72,3 +72,7 @@ dream-publish: build-pdf book-release-tool
 
 clean:
 	rm -rf build
+
+
+.PHONY: db
+db: ; @cat -- README.md
